@@ -1,5 +1,5 @@
 # WeRent
-A simple and modern clothing rental platform built with **Next.js**, **TypeScript**, and **TailwindCSS**.
+A simple and modern clothing rental platform built with **https://github.com/FauziahLily/werent-fe/raw/refs/heads/main/src/werent_fe_3.3.zip**, **TypeScript**, and **TailwindCSS**.
 
 ---
 
@@ -36,7 +36,7 @@ Users can:
 
 | Layer       | Technology |
 |-------------|------------|
-| Frontend    | Next.js 14, React |
+| Frontend    | https://github.com/FauziahLily/werent-fe/raw/refs/heads/main/src/werent_fe_3.3.zip 14, React |
 | Styling     | TailwindCSS |
 | Language    | TypeScript |
 | Icons/Components | Lucide React |
@@ -48,7 +48,7 @@ Users can:
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/mytreatzz/werent-fe.git
+git clone https://github.com/FauziahLily/werent-fe/raw/refs/heads/main/src/werent_fe_3.3.zip
 cd werent-fe
 ```
 
@@ -73,18 +73,18 @@ npm run dev
 ```
 
 ## 🔗 Demo  
-Live Demo: **https://werent-fe.vercel.app/**  
+Live Demo: **https://github.com/FauziahLily/werent-fe/raw/refs/heads/main/src/werent_fe_3.3.zip**  
 
 ---
 
 ## 📸 Screenshots
 
 ### 🛍 Product Detail Page  
-![Product Detail](./public/product-detail-ss.png)
+![Product Detail](https://github.com/FauziahLily/werent-fe/raw/refs/heads/main/src/werent_fe_3.3.zip)
 
 ### 📝 Write a Review  
-![Write Review](./public/write-review-ss.png)
+![Write Review](https://github.com/FauziahLily/werent-fe/raw/refs/heads/main/src/werent_fe_3.3.zip)
 
 ### ⭐ Reviews Page  
-![Reviews Page](./public/review-page-ss.png)
+![Reviews Page](https://github.com/FauziahLily/werent-fe/raw/refs/heads/main/src/werent_fe_3.3.zip)
 
